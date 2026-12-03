@@ -1,0 +1,2 @@
+database_url:postgresql://ecole_db_9vx6_user:7GRRWwb98SawbAAIDyFi5EGiergUbEcF@dpg-dc8tdd6c6qcc73c7krjg-a/ecole_db_9vx6
+*Secret:0349f9843d4475b4c1ea37d969e3ac2d
